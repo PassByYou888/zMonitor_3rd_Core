@@ -2,6 +2,8 @@
 
 # What is zMonitor_3rd_Core
 
+> **Development philosophy: human-centered, AI-assisted.** All of Lao Zhang's projects follow this principle: without AI, people can still competently take over and continue the existing development. For example, you can take a repository's code and carry on development completely independently of AI, relying on the source code, documentation and standard engineering workflows; AI is a force that accelerates development, not a barrier to taking over a project.
+
 **zMonitor_3rd_Core** is based on Pascal to reproduce the core technology of China's third and fourth generation monitoring systems from 2004 to 2012.
 
 After the Ministry of Public Security proposed the smart city security plan in 2006, there was a trend of monitoring platform entrepreneurship among the people. At that time, many PAS circle people wrote such systems by themselves.
@@ -68,10 +70,12 @@ Classified by source files:
 
 ## Hypothetical AI Regeneration Cost Estimate
 
-> Note: This repository was not necessarily written entirely by AI; much of the code may be human-written. The figures below are only a hypothetical budget for regenerating the entire codebase with AI from scratch, not actual expenses. Based on December 2026 API list prices (1 USD ≈ 7.1 CNY), assuming daytime work (no DeepSeek off-peak discount) and an average of 1.5 failed attempts (1 success + 1.5 failed retries = 2.5 attempts in total), with 5x source tokens for input and 2x for output per attempt, excluding caching and Batch discounts.
+> Note: This repository was not necessarily written entirely by AI; much of the code may be human-written. The figures below are only a hypothetical budget for regenerating the entire codebase with AI from scratch, not actual expenses. Based on December 2026 API list prices (1 USD ≈ 7.1 CNY), assuming daytime work (no DeepSeek off-peak discount) and, based on statistical estimates, an average of 3 or more failed attempts per project; here we conservatively assume 3 failures (1 success + 3 failed retries = 4 attempts in total), with 5x source tokens for input and 2x for output per attempt, excluding caching and Batch discounts.
+>
+> No project is conjured out of thin air: every project is built through repeated failures, setbacks, and retries, which is the normal way an AI agent develops software. Before agents and the AI era became mainstream, the author also frequently overturned his own designs and architectures; each overturn was a step forward, and each overturn meant starting over from scratch. Traces of this evolution can be seen in projects such as ZServer4D and in the path from ZNet to ZNetV2.
 
 - Source size: about 3,151,961 tokens (estimated at 3.34 characters/token)
-- Estimated token consumption: about 39,399,512 input tokens, about 15,759,805 output tokens
-- DeepSeek (deepseek-v4-pro daytime): about ¥780 ($110)
-- Claude (Claude Sonnet 5.5/5.6): about ¥1,678 ($236)
-- GPT (GPT-6.2 Sol): about ¥1,678 ($236)
+- Estimated token consumption: about 63,039,220 input tokens, about 25,215,688 output tokens
+- DeepSeek (deepseek-v4-pro daytime): about ¥1,248 ($176)
+- Claude (Claude Sonnet 5.5/5.6): about ¥2,685 ($378)
+- GPT (GPT-6.2 Sol): about ¥2,685 ($378)
