@@ -45,3 +45,21 @@ By,**q600585**
 
 
 2023-3-21
+
+---
+
+## Technology Systems
+
+Classified by source files:
+
+- Object Data & Storage (S02)
+- Rendering & Graphics (S09)
+- FFmpeg & Media Playback (S15)
+
+## Code Statistics
+
+- Code lines (non-empty, non-comment): 255,531
+- Physical lines: 338,146
+- Code files: 346
+- Language breakdown: Pascal 254,239 (99.5%); ASM 1,231 (0.5%); Shell/Bat/PS 61 (0.0%)
+- Counting rules: code lines are non-empty, non-comment lines; binaries and form/project descriptor files are excluded.
