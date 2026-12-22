@@ -50,6 +50,13 @@ By,**q600585**
 
 ---
 
+## Dependencies
+
+- Toolchains, third-party components, models and other dependencies required for building and running are described in the corresponding sections above.
+- Related repositories and projects: [zRasterization](https://github.com/PassByYou888/zRasterization).
+
+---
+
 ## Technology Systems
 
 Classified by source files:
@@ -57,6 +64,8 @@ Classified by source files:
 - Object Data & Storage (S02)
 - Rendering & Graphics (S09)
 - FFmpeg & Media Playback (S15)
+
+---
 
 ## Code Statistics
 
@@ -79,3 +88,9 @@ Classified by source files:
 - DeepSeek (deepseek-v4-pro daytime): about ¥1,248 ($176)
 - Claude (Claude Sonnet 5.5/5.6): about ¥2,685 ($378)
 - GPT (GPT-6.2 Sol): about ¥2,685 ($378)
+
+---
+
+## About the author
+
+**Lao Zhang (QQ: 600585)** — independent developer (PassByYou888), maintaining the Z-family open-source projects. Projects and feedback: <https://github.com/PassByYou888>.

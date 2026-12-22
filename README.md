@@ -58,6 +58,13 @@ by,**qq600585**
 
 ---
 
+## 项目依赖关系
+
+- 构建与运行所需的工具链、第三方组件与模型等依赖见上文对应章节。
+- 相关仓库与项目：[zRasterization](https://github.com/PassByYou888/zRasterization)。
+
+---
+
 ## 技术体系构成
 
 按项目源码文件归类：
@@ -65,6 +72,8 @@ by,**qq600585**
 - 对象数据与存储体系（S02）
 - 渲染与图形体系（S09）
 - FFmpeg 与媒体播放体系（S15）
+
+---
 
 ## 代码量统计
 
@@ -87,3 +96,9 @@ by,**qq600585**
 - DeepSeek（deepseek-v4-pro 白天价）：约 ¥1,248（$176）
 - Claude（Claude Sonnet 5.5/5.6）：约 ¥2,685（$378）
 - GPT（GPT-6.2 Sol）：约 ¥2,685（$378）
+
+---
+
+## 关于作者
+
+**老张（QQ: 600585）** — 独立开发者（PassByYou888），长期维护 Z 系开源项目。项目与反馈：<https://github.com/PassByYou888>。
