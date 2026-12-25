@@ -2,6 +2,7 @@
 
 > **Z 系开源项目导航**：本项目属于 Z 系开源生态。项目入口 [zpascal.net/capabilities.html?cat=systems](https://zpascal.net/capabilities.html?cat=systems) · 能力与下载总览 [zpascal.net](https://zpascal.net/) · 桌面工作台 [Z-Studio](https://zpascal.net/zstudio.html) · 开源主页 [GitHub @PassByYou888](https://github.com/PassByYou888) · 问题反馈 [Issues](https://github.com/PassByYou888/zMonitor_3rd_Core/issues)
 
+> 中文版：[README.md](README.md) | English version: [readme_en.md](readme_en.md)
 
 > **开发理念：以人类为中心，借助 AI 的力量。** 老张的所有项目都坚持这一原则：离开 AI 之后，人类仍然可以胜任并接手现有的开发。例如，你现在使用一个仓库的代码继续开发，可以完全脱离 AI，依靠源码、文档和常规工程流程独立完成；AI 只是加速开发的力量，不是接手项目的门槛。
 
@@ -16,7 +17,6 @@
 **zMonitor_3rd_Core**也是Z-AI在1.4版本重点更新的一项技术,因为ZAI将录存系统剥离成独立的子系统
 
 在近两年低频率更新时期中,我个人的设计理念和技术观一直在自我更新,从对技术梳理的细节到设计,都会区别于我以前的开源项目.
-
 
 # 技术组成体系与设计
 
@@ -52,8 +52,6 @@
 # 移植
 - source中的代码可以支持fpc+delphi,同时也可以支持安卓,苹果,iot,hpc,windows
 - demo中的代码都是delphi的,编写方便
-
-
 
 by,**qq600585**
 
