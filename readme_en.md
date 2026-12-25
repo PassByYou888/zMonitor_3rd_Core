@@ -1,6 +1,10 @@
-**machine translation**
-
 # What is zMonitor_3rd_Core
+
+> **Z-series open-source navigation**: this project is part of the Z-series open-source ecosystem. Project entry [zpascal.net/capabilities.html?cat=systems](https://zpascal.net/capabilities.html?cat=systems) · Capability and download overview [zpascal.net](https://zpascal.net/) · Desktop workbench [Z-Studio](https://zpascal.net/zstudio.html) · GitHub [@PassByYou888](https://github.com/PassByYou888) · Feedback [Issues](https://github.com/PassByYou888/zMonitor_3rd_Core/issues)
+
+> Chinese version: [README.md](README.md) | English version: [readme_en.md](readme_en.md)
+
+**machine translation**
 
 > **Development philosophy: human-centered, AI-assisted.** All of Lao Zhang's projects follow this principle: without AI, people can still competently take over and continue the existing development. For example, you can take a repository's code and carry on development completely independently of AI, relying on the source code, documentation and standard engineering workflows; AI is a force that accelerates development, not a barrier to taking over a project.
 
@@ -16,7 +20,6 @@ Early monitoring system is a core recording system developed by 1-2 core program
 
 During the last two years of low-frequency updates, my personal design concepts and technical concepts have been self-renewing, ranging from the details of technology combing to design, to my previous open source projects.
 
-
 # Technical Composition System and Design
 
 - **ZDB2**: This is a technology system that solves database problems by designing data engine independently. **ZDB2** supports parallelism, the underlying design framework of multi-threaded disk and data IO, and the requirements of peer-to-peer HPC servers. At the same time**ZDB2** also contains a series of peripheral support systems for designing data structures, chain tables, hash tables, dictionary tables, threads, etc. Combining this series of small technical solutions to form an autonomous data engine solution.
@@ -25,7 +28,6 @@ During the last two years of low-frequency updates, my personal design concepts 
 - **Significance of raster technology in monitoring system**: Video frame content is raster. If you want to add watermarks and draw wireframes, raster will be used. After the raster support system is improved, the programmable support of video frames will be strong.
 - **Rendering Engine Technology**: Rendering Engine works as a middleware interface, independent of systems such as FMX and OpenGL and gles. Rendering design positioning is platform independent, output interface independent, ** Rendering Engine Technology is meaningful for monitoring ** The output of monitoring point applications and wireframe video frames.
 - **Video Codec Technology**: My technical support system for video codec is mature in Z-AI application in business. The underlying layer uses **ffmpeg** for hardware acceleration. After comparing the same performance with native Pascal codec, I chose to rely on **ffmpeg**. In addition, there are many encapsulations for **ffmpeg** application scenarios, there are 5-6 scenarios in the decoding library alone. These include live broadcasting, push streaming, and so on. Common Technological Systems for Video Acquisition
-
 
 # Investability
 
@@ -41,10 +43,7 @@ During the last two years of low-frequency updates, my personal design concepts 
 - From kernel libraries to rasters, rendering engines, encoding and decoding will all use special headers to distinguish between previous open source projects, without conflicts between libraries of earlier open source projects
 - zMonitor_3rd_Core is closer to a stand-alone project and demo-like
 
-
-
 By,**q600585**
-
 
 2023-3-21
 
